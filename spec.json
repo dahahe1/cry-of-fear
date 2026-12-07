@@ -1,0 +1,14 @@
+{
+  "repo": "dahahe1/cry-of-fear",
+  "tagPrefix": "s",
+  "sources": [
+    { "local": "E:/SteamLibrary/steamapps/common/Cry of Fear/port" }
+  ],
+  "patch": {
+    "index.html": [
+      ["if(batch.length)fetch('/__cof_runtime_log',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(batch),keepalive:true}).catch(()=>{});", ""]
+    ]
+  },
+  "pages": ["index.html"],
+  "home": ["^cof\\.(js|data)$", "^programs\\.txt$"]
+}
